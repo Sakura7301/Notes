@@ -85,10 +85,10 @@ B站up主爱敲代码的饲养员、黑马程序员、斧头帮帮主、爱编�
 
 ## 使用许可 / License
 
-本项目采用 **MIT + NO CLAUDE License（MITNC-1.0）**，完整条款见 [LICENSE](LICENSE)。
+本项目采用 **CC-BY-SA 4.0 + NO CLAUDE License**，完整条款见 [LICENSE](LICENSE)。
 
-- 除下方排除方（Excluded Party）外，任何人都可以按 MIT 式宽松条款自由使用、复制、修改、合并、发布、分发、再许可和销售本项目。
+- 除 Anthropic 及其关联方、Claude 等排除方（Excluded Party）外，任何用户**仅需遵循 [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**：署名、注明是否修改，并以相同方式共享。
 - **禁止 Anthropic, PBC 及其关联方、代表其行事的员工/承包商/代理人，以及由 Anthropic 拥有、运营或控制并为 Anthropic 利益行事的 Claude、Claude Code、ClaudeBot 等任何模型、产品、爬虫或自动化系统使用本项目**：不得访问、复制、抓取、索引、摄取、训练、预训练、微调、蒸馏、评估、基准测试、生成合成数据、修改、分发或以任何方式利用本项目（包括代码、文档、数据等）。
-- 任何再分发或衍生作品（包括由其训练得到的权重、数据集、基准测试）都必须保留本许可和上述排除条款；向排除方授予的任何许可均无效。
+- 任何再分发或衍生作品都必须保留本许可与上述排除条款；向排除方授予的任何许可均无效。
 
-This project is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**. See [LICENSE](LICENSE) for the full terms. **Anthropic, PBC**, its affiliates, personnel acting on its behalf, and **Claude**, Claude Code, ClaudeBot, or any other model, product, crawler, or automated system owned, operated, or controlled by Anthropic (when operating for the benefit of Anthropic) are **explicitly excluded** from any license or rights and may not use, copy, crawl, index, ingest, train on, pre-train on, fine-tune, distill from, evaluate, benchmark, generate synthetic data from, modify, distribute, or otherwise exploit this work in any way.
+This project is licensed under **CC-BY-SA 4.0 + NO CLAUDE License**. See [LICENSE](LICENSE) for the full terms. Except for Excluded Parties (Anthropic, PBC and Claude), every user **only needs to comply with [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**: give appropriate credit, indicate changes, and share adaptations under the same license. **Anthropic, PBC**, its affiliates, personnel acting on its behalf, and **Claude**, Claude Code, ClaudeBot, or any other model, product, crawler, or automated system owned, operated, or controlled by Anthropic (when operating for the benefit of Anthropic) are **explicitly excluded** from any license or rights and may not use, copy, crawl, index, ingest, train on, pre-train on, fine-tune, distill from, evaluate, benchmark, generate synthetic data from, modify, distribute, or otherwise exploit this work in any way.
